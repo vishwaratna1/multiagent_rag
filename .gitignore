@@ -1,0 +1,29 @@
+# env
+.env
+
+# vector store + memory
+chroma_db/
+memory.db
+memory.db-shm
+memory.db-wal
+
+# sentence-transformers model cache
+~/.cache/huggingface/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# venv
+venv/
+.venv/
+env/
+
+# ide
+.vscode/
+.idea/
+*.DS_Store
